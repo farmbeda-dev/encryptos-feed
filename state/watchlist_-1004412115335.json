@@ -1,0 +1,52 @@
+{
+  "watch": {
+    "SXTUSDT": {
+      "added_at": "2026-07-15 11:35:05"
+    },
+    "BLUAIUSDT": {
+      "added_at": "2026-07-15 11:36:02"
+    }
+  },
+  "positions": {
+    "AKEUSDT": {
+      "entry": 0.000669,
+      "side": "long",
+      "leverage": 3.0,
+      "sl_price": 0.0006489299999999999,
+      "tp_price": 0.0007805,
+      "added_at": "2026-07-15 19:15:16",
+      "alertado": {
+        "sl": true,
+        "tp": false,
+        "ep": false
+      }
+    },
+    "REUSDT": {
+      "entry": 0.4907,
+      "side": "long",
+      "leverage": 3.0,
+      "sl_price": 0.475979,
+      "tp_price": 0.5724833333333333,
+      "added_at": "2026-07-15 21:48:58",
+      "alertado": {
+        "sl": false,
+        "tp": false,
+        "ep": true
+      }
+    },
+    "USUSDT": {
+      "entry": 0.35127,
+      "side": "long",
+      "leverage": 3.0,
+      "sl_price": 0.34073190000000003,
+      "tp_price": 0.40981500000000004,
+      "added_at": "2026-07-15 21:49:09",
+      "alertado": {
+        "sl": false,
+        "tp": false,
+        "ep": false
+      }
+    }
+  },
+  "last_thread_id": 1283
+}
